@@ -46,3 +46,10 @@ Example MCP host configuration (opencode):
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Rust port
+
+A drop-in Rust port lives in  (single binary, same stdio protocol,
+tool schemas and environment variables). Measured ~14x faster startup and
+~10x lower idle memory — see ; parity notes in
+.
